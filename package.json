@@ -19,7 +19,7 @@
 		"accessor-fn": "1.5.3",
 		"date-fns": "4.4.0",
 		"kapsule": "1.16.3",
-		"mongodb": "7.7.0",
+		"mongodb": "7.9.0",
 		"papaparse": "5.7.0",
 		"polished": "4.3.1",
 		"ramda": "0.32.0",
